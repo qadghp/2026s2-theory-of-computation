@@ -1,0 +1,4 @@
+baseURL = 'https://qadghp.github.io/2026s2-theory-of-computation/'
+languageCode = 'en-us'
+title = 'Theory of Computation'
+theme = 'ananke'
